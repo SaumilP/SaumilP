@@ -210,8 +210,8 @@ Tools I build to stay close to the code: CLIs and automation, mostly in Rust.
 | Metric | Value |
 |--------|-------|
 | 🚀 Repositories (public) | 60 |
-| 🌱 Recent Activity | No recent public activity |
-| 🧪 Last Updated | 2026-11-23 04:39 UTC |
+| 🌱 Recent Activity | WatchEvent on workersio/breakscale (2026-11-25) |
+| 🧪 Last Updated | 2026-11-30 05:00 UTC |
 <!-- DASHBOARD:END -->
 
 ---
