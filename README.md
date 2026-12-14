@@ -211,7 +211,7 @@ Tools I build to stay close to the code: CLIs and automation, mostly in Rust.
 |--------|-------|
 | 🚀 Repositories (public) | 60 |
 | 🌱 Recent Activity | WatchEvent on workersio/breakscale (2026-11-25) |
-| 🧪 Last Updated | 2026-12-07 05:05 UTC |
+| 🧪 Last Updated | 2026-12-14 11:29 UTC |
 <!-- DASHBOARD:END -->
 
 ---
